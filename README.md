@@ -8,9 +8,17 @@
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=Cafurink42&count_private=true&include_all_commits=true&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
 </p>
 
+<p align="center"><b>Worked with:</b></p>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,nodejs,git,linux,python,php,laravel,c&theme=dark&perline=9" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs,git,linux,py,php,laravel,c&theme=dark&perline=9" alt="Technologies" />
 </p>
+
+<p align="center"><b>Also working with:</b></p>
+
+<!-- RECENT-LANGS:START -->
+<p align="center"><sub>Updated automatically from recent commits.</sub></p>
+<!-- RECENT-LANGS:END -->
 
 <div align="center">
 
