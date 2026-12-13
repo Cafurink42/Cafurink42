@@ -23,6 +23,7 @@
   <img align="center" alt="python" height="30" width="40" src  = "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="php" height="30" width="40" src  = "https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
   <img align="center" alt="laravel" height="60" width=40" src="https://github.com/user-attachments/assets/9fd278f5-f9c3-4296-aeb3-cf454464f337" />
+  <img align="center" alt="C" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
 
 
   
