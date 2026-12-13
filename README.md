@@ -1,36 +1,46 @@
-<div>
-  <h1 align="center">
-  Carlos Daniel Guth
-  </h1>
+<h1 align="center">Carlos Daniel Guth</h1>
 
-  <p align="center">
-      <img width="10%" align="center" valign="middle" src="https://avatars.githubusercontent.com/u/96921550?s=400&u=8f6586097e440229e0ca6ef4ed9a74141137a5e8&v=4" target="_blank"/>
-  </p>
-</div>
+<p align="center">
+  <img src="https://github.com/Cafurink42.png?size=200" width="120" alt="Foto de Carlos Daniel Guth" style="border-radius: 50%;" />
+</p>
 
-<div align="center">
+<p align="center">
+  Desenvolvedor focado em back-end e sistemas, sempre aprendendo algo novo. 🚀
+</p>
+
+<p align="center">
   <a href="https://github.com/Cafurink42">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=Cafurink42&count_private=true&include_all_commits=true&show_icons=true&theme=white&hide_border=false&show_owner=true"/>
+    <img src="https://img.shields.io/github/followers/Cafurink42?label=Seguidores&style=for-the-badge&logo=github&color=2ea043" alt="Seguidores" />
   </a>
-</div>
+  <img src="https://komarev.com/ghpvc/?username=Cafurink42&label=Visitas&style=for-the-badge&color=0e75b6" alt="Visitas ao perfil" />
+</p>
 
-<div align="center" valign="top"><br>
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="nodejs" height="30" width="40" src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg">
-  <img align="center" alt="git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  <img align="center" alt="linux" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-  <img align="center" alt="python" height="30" width="40" src  = "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="php" height="30" width="40" src  = "https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img align="center" alt="laravel" height="60" width=40" src="https://github.com/user-attachments/assets/9fd278f5-f9c3-4296-aeb3-cf454464f337" />
-  <img align="center" alt="C" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
+---
 
+<h2 align="center">🛠️ Tecnologias</h2>
 
-  
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,nodejs,git,linux,python,php,laravel,c&theme=dark&perline=9" alt="Tecnologias" />
+  </a>
+</p>
 
+---
 
-</div><br>
+<h2 align="center">📊 Estatísticas</h2>
 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Cafurink42&count_private=true&include_all_commits=true&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cafurink42&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Linguagens mais usadas" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Cafurink42&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
+</p>
+
+---
+
+<h2 align="center">🐍 Contribuições</h2>
 
 <div align="center">
 
