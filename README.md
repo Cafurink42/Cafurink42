@@ -18,10 +18,10 @@
 
 <!-- RECENT-LANGS:START -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,c,py,docker,html&theme=dark" alt="React, JavaScript, C, Python, Docker, HTML" />
+  <img src="https://skillicons.dev/icons?i=react,js,c,docker,html,css&theme=dark" alt="React, JavaScript, C, Docker, HTML, CSS" />
 </p>
 
-<p align="center"><sub>React, JavaScript, C, Python, Docker, HTML (last 30 days)</sub></p>
+<p align="center"><sub>React, JavaScript, C, Docker, HTML, CSS (last 30 days)</sub></p>
 <!-- RECENT-LANGS:END -->
 
 <div align="center">
